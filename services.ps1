@@ -674,4 +674,4 @@ try {
     Write-Host "  Error accessing system information: $($_.Exception.Message)" -ForegroundColor Red
 }
 
-Write-Host "`nChecks Completed " -ForegroundColor Cyan
+Write-Host "`nChecks Completed" -ForegroundColor Cyan
