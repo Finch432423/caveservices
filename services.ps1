@@ -7,7 +7,7 @@ if (-not $isAdmin) {
     exit
 }
 
-Write-Host "made with love by lily<3 & extra detections by drvalor" -ForegroundColor Cyan
+Write-Host "Services Check" -ForegroundColor Cyan
 Write-Host ""
 
 try {
@@ -674,4 +674,4 @@ try {
     Write-Host "  Error accessing system information: $($_.Exception.Message)" -ForegroundColor Red
 }
 
-Write-Host "`nCheck Complete, hit up @valor4.0 if u run into any issues. " -ForegroundColor Cyan
+Write-Host "`nChecks Completed " -ForegroundColor Cyan
